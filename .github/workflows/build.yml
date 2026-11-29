@@ -57,6 +57,7 @@ jobs:
         run: |
           hugo --minify --baseURL "${{ github.event_name == 'push' && 'https://stotrasamhita.github.io/smriti-kaustubha/' || 'http://localhost/' }}"
           mkdir -p public/pdf && cp build/pdf/sk-samvatsara*.pdf build/pdf/sk-samvatsara-corrections.tsv public/pdf/
+          cp build/pdf/sk-ashauca*.pdf build/pdf/sk-ashauca-corrections.tsv public/pdf/
           cp build/pdf/sk-samvatsara.pdf public/pdf/sk-caitra-vaisakha.pdf            # address circulated earlier
           cp build/pdf/sk-samvatsara-draft.pdf public/pdf/sk-caitra-vaisakha-draft.pdf
           npx --yes "pagefind@${PAGEFIND_VERSION}" --site public
@@ -67,6 +68,8 @@ jobs:
           path: |
             build/pdf/sk-samvatsara*.pdf
             build/pdf/sk-samvatsara-corrections.tsv
+            build/pdf/sk-ashauca*.pdf
+            build/pdf/sk-ashauca-corrections.tsv
 
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name == 'push'

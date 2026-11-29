@@ -179,7 +179,19 @@ def indices_tex(idx, scan_of):
         url = f"{SITE}/{fm['didhiti']}/{fm['section']}/{slug}/#p{page}"
         L.append(rf"{page} & {scan_of(page)} & \href{{{url}}}{{\texttt{{{slug}\#p{page}}}}} \\")
     L += [r"\end{skconcordance}"]
-    return "\n".join(L) + "\n"
+    return "\n".join(drop_empty_lists(L)) + "\n"
+
+
+def drop_empty_lists(L):
+    """Leave out an index with no entries (e.g. no calendar tags in the Āśauca-dīdhiti): an empty list is a LaTeX error."""
+    out = []
+    for line in L:
+        if line == r"\end{skindexlist}" and out[-1] == r"\begin{skindexlist}":
+            out.pop()
+            out.pop()  # its \skindex heading
+            continue
+        out.append(line)
+    return out
 
 
 def main():
@@ -219,6 +231,8 @@ def main():
              tomllib.loads((ROOT / "data/pages.toml").read_text(encoding="utf-8")).values()}
     tex_idx = indices_tex(collect(files), lambda p: scans.get(p) or "–")
     title = ", ".join(h["title"] for h in heads)
+    # The dīdhiti's own title (संवत्सरदीधितिः, आशौचदीधितिः) for the cover and running head.
+    didhiti_title = tomllib.loads((files[0].parent.parent / "_index.md").read_text(encoding="utf-8").split("+++")[1])["title"]
     pages = f"{heads[0]['pages'][0]}–{heads[-1]['pages'][1]}"
 
     if args.script != "devanagari":
@@ -235,7 +249,7 @@ def main():
     tex = BUILD / f"{args.name}.tex"
     subprocess.run(["pandoc", str(BUILD / "text.md"), "-f", "markdown-smart-auto_identifiers",
                     "--lua-filter", str(PDF / "sk.lua"), "--template", str(PDF / "sk.latex"),
-                    "-V", f"section-title={title}", "-V", f"pages={pages}",
+                    "-V", f"section-title={title}", "-V", f"didhiti-title={didhiti_title}", "-V", f"pages={pages}",
                     "-V", f"script={args.script}", *(["-V", "draft=true"] if args.draft else []), "--include-after-body", str(BUILD / "indices.tex"),
                     "-o", str(tex)], check=True)
     if args.tex_only:

@@ -4,8 +4,8 @@ A digital edition of the **Smṛti-kaustubha** of Anantadeva (son of Āpadeva), 
 dharmaśāstra digest (*nibandha*) on tithi-nirṇaya and the observances of the year, month by month.
 Part of the [StotraSamhita](https://github.com/stotrasamhita) family of Sanskrit-text projects.
 
-> 🚧 **Work in progress: Phase 0 pilot.** The whole Saṃvatsara-dīdhiti (printed pp.83–580) is structured,
-> tagged and published as a website and a PDF, **but not yet proof-read against the page images**. See
+> 🚧 **Work in progress: Phase 0 pilot.** The Saṃvatsara- and Āśauca-dīdhitis (printed pp.83–596) are structured,
+> tagged and published as a website and two PDFs, **but not yet proof-read against the page images**. See
 > [`docs/pilot-report.md`](docs/pilot-report.md) and [`docs/spec.md`](docs/spec.md).
 
 ## Goals
@@ -36,7 +36,7 @@ Both outputs are generated from the same master text.
 | प्रास्ताविकम् (editor's introduction) and विषयानुक्रमः (topic list) | 5–16 | OCR only |
 | तिथिदीधितिः | 1–82 | OCR only |
 | संवत्सरदीधितिः | 83–580 | all of pp.83–580 cleaned and tagged |
-| आशौचदीधितिः | 581–596 | OCR only |
+| आशौचदीधितिः | 581–596 | all of pp.581–596 cleaned and tagged |
 | काशीस्थपुस्तकशुद्धपाठान्तराणि (variant readings) | appendix | OCR only |
 
 ## Repository layout
@@ -58,7 +58,7 @@ Both outputs are generated from the same master text.
 ```sh
 git submodule update --init           # hugo-book theme
 python3 tools/validate.py             # page markers, IDs, shortcodes, source IDs
-make pdf                              # build/pdf/sk-samvatsara.pdf (+ -draft.pdf with OCR apparatus)
+make pdf                              # build/pdf/sk-samvatsara.pdf and sk-ashauca.pdf (+ -draft.pdf with OCR apparatus)
 make site && hugo server              # site with Pagefind search (Hugo ≥ 0.158 extended)
 ```
 

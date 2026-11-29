@@ -32,9 +32,12 @@ pp.83–84, scan 102–103, offset 19) and the chapters after the months, each c
 section without month tags: `adhimasa` (pp.520–529), `candrabda` (pp.529–530), `sankranti` (pp.530–548), `saurabda`
 (pp.548–554), `savanabda` (pp.554–557), `barhaspatya` (pp.557–560), `nakshatra` (pp.560–566) and `kali` (pp.567–580,
 ending "इति स्मृतिकौस्तुभे संवत्सरदीधितिः संपूर्णा"). The whole Saṃvatsara-dīdhiti (pp.83–580, scan 102–597) is now in.
-The Āśauca-dīdhiti (from p.581, scan 598) is untouched; process it only when the maintainer asks for it.
+The Āśauca-dīdhiti followed (pp.581–596, scan 598–613, offset 17; its opening verse names Jīvadeva as author): one
+section `ashauca-nirnayah` under `content/ashauca/` (IDs `sk.a.*`), built as a separate PDF `sk-ashauca`. The
+Tithi-dīdhiti (pp.1–82) and the appendix of variant readings (scan 614 on) are untouched; process them only when the
+maintainer asks for them.
 
-Pilot state (see `docs/pilot-report.md`): all twenty-one sections are in `content/samvatsara/` at status `cleaned`
+Pilot state (see `docs/pilot-report.md`): all twenty-one Saṃvatsara sections and the Āśauca section are in `content/` at status `cleaned`
 (machine cleanup + tagging, no proof-reading against images). Site, PDF and indices build. Next: page images,
 then proof-reading passes 1 and 2 from `docs/proofreading/<section>.md`.
 

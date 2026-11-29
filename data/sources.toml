@@ -867,3 +867,17 @@ name = "शातातपः"
 iast = "Śātātapa"
 type = "smrti"
 seen = ["शातातपः", "शातातपोक्तेः", "शातातपवाक्येन", "बृहच्छातातपः"]
+
+# Added with the Āśauca-dīdhiti (pp.581–596).
+
+[angiras]
+name = "अङ्गिराः"
+iast = "Aṅgiras"
+type = "smrti"
+seen = ["अङ्गिरस्मरणात्", "तदाहाङ्गिराः"]
+
+[prajapati]
+name = "प्रजापतिः"
+iast = "Prajāpati"
+type = "smrti"
+seen = ["प्रजापतिवचनात्"]

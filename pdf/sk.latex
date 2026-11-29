@@ -70,7 +70,7 @@ $endif$
 %% Running heads: left, the dīdhiti; right, the current topic. Page numbers of this edition outside.
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[LE]{\small संवत्सरदीधितिः}
+\fancyhead[LE]{\small $didhiti-title$}
 \fancyhead[RO]{\small\rightmark}
 \fancyhead[LO,RE]{\latinfont\small\thepage}
 \renewcommand{\headrulewidth}{0.3pt}
@@ -101,7 +101,7 @@ $endif$
   \vspace*{30mm}
   {\Huge स्मृतिकौस्तुभः}\par\bigskip
   {\Large अनन्तदेवप्रणीतः}\par\bigskip
-  {\large संवत्सरदीधितिः · $section-title$}\par\vfill
+  {\large $didhiti-title$ · $section-title$}\par\vfill
   {\latinfont
   Nirṇaya Sāgara Press, Bombay, 2nd ed., 1931, printed pp.\,$pages$\par\medskip
   Digital edition · Phase~0 pilot · \today\par\medskip

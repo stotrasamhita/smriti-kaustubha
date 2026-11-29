@@ -1,13 +1,13 @@
-# Phase 0 pilot report: the Saṃvatsara-dīdhiti (printed pp.83–580)
+# Phase 0 pilot report: the Saṃvatsara- and Āśauca-dīdhitis (printed pp.83–596)
 
-Status on 2026-11-10 (rest of the Saṃvatsara-dīdhiti added). The pilot was planned for the Caitra-kṛtyam (pp.85–108); the Vaiśākha-kṛtyam
+Status on 2026-11-29 (Āśauca-dīdhiti added). The pilot was planned for the Caitra-kṛtyam (pp.85–108); the Vaiśākha-kṛtyam
 (pp.108–117, scan 127–136), the Jyeṣṭha-kṛtyam (pp.117–137, scan 136–156), the Āṣāḍha-kṛtyam
 (pp.137–148, scan 156–167), the Śrāvaṇa-kṛtyam (pp.148–200, scan 167–217), the Bhādrapada-kṛtyam
 (pp.201–287, scan 218–304), the Āśvina-kṛtyam (pp.287–357, scan 304–374), the Kārttika-kṛtyam
 (pp.358–427, scan 375–444) the Mārgaśīrṣa-kṛtyam (pp.427–432, scan 444–449), the
 Pauṣa-kṛtyam (pp.432–439, scan 449–456), the Māgha-kṛtyam (pp.439–513, scan 456–530) and the
 Phālguna-kṛtyam (pp.513–519, scan 530–536) were added so that whole months can be circulated for comment; then the
-opening verses (pp.83–84) and the eight chapters after the months (pp.520–580), completing the Saṃvatsara-dīdhiti. The pilot's gate (spec §9) is "pilot site and PDF approved; text model frozen". This report
+opening verses (pp.83–84) and the eight chapters after the months (pp.520–580), completing the Saṃvatsara-dīdhiti, and then the Āśauca-dīdhiti (pp.581–596, scan 598–613). The pilot's gate (spec §9) is "pilot site and PDF approved; text model frozen". This report
 says what is ready for that review and what is still missing.
 
 ## Deliverables
@@ -24,16 +24,16 @@ says what is ready for that review and what is still missing.
 
 | | Count |
 |---|---|
-| | Caitra (pp.85–108) | Vaiśākha (pp.108–117) | Jyeṣṭha (pp.117–137) | Āṣāḍha (pp.137–148) | Śrāvaṇa (pp.148–200) | Bhādrapada (pp.201–287) | Āśvina (pp.287–357) | Kārttika (pp.358–427) | Mārgaśīrṣa (pp.427–432) | Pauṣa (pp.432–439) | Māgha (pp.439–513) | Phālguna (pp.513–519) | Opening and closing chapters (pp.83–84, 520–580) |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Topic files | 10 | 5 | 8 | 4 | 16 | 37 | 26 | 38 | 5 | 4 | 29 | 4 | 24 |
-| Paragraphs with stable IDs / set verses | 44 / 10 | 19 / 0 | 18 / 0 | 19 / 0 | 86 / 0 | 96 / 0 | 67 / 0 | 67 / 0 | 7 / 0 | 9 / 0 | 52 / 0 | 10 / 0 | 58 / 21 |
-| Quotations tagged (`q`) | 122 | 48 | 47 | 75 | 231 | 427 | 334 | 224 | 24 | 17 | 282 | 26 | 253 |
-| OCR corrections tagged (`corr`) | 259 | 120 | 281 | 145 | 677 | 1223 | 989 | 1076 | 73 | 112 | 1192 | 128 | 1148 |
-| Doubtful readings `[?]` | 43 | 18 | 40 | 19 | 65 | 124 | 131 | 125 | 7 | 19 | 174 | 25 | 193 |
-| 1931 footnotes (`fn`) | 29 | 11 | 19 | 4 | 30 | 22 | 23 | 13 | 0 | 1 | 9 | 0 | 4 |
+| | Caitra (pp.85–108) | Vaiśākha (pp.108–117) | Jyeṣṭha (pp.117–137) | Āṣāḍha (pp.137–148) | Śrāvaṇa (pp.148–200) | Bhādrapada (pp.201–287) | Āśvina (pp.287–357) | Kārttika (pp.358–427) | Mārgaśīrṣa (pp.427–432) | Pauṣa (pp.432–439) | Māgha (pp.439–513) | Phālguna (pp.513–519) | Opening and closing chapters (pp.83–84, 520–580) | Āśauca (pp.581–596) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Topic files | 10 | 5 | 8 | 4 | 16 | 37 | 26 | 38 | 5 | 4 | 29 | 4 | 24 | 7 |
+| Paragraphs with stable IDs / set verses | 44 / 10 | 19 / 0 | 18 / 0 | 19 / 0 | 86 / 0 | 96 / 0 | 67 / 0 | 67 / 0 | 7 / 0 | 9 / 0 | 52 / 0 | 10 / 0 | 58 / 21 | 19 / 0 |
+| Quotations tagged (`q`) | 122 | 48 | 47 | 75 | 231 | 427 | 334 | 224 | 24 | 17 | 282 | 26 | 253 | 29 |
+| OCR corrections tagged (`corr`) | 259 | 120 | 281 | 145 | 677 | 1223 | 989 | 1076 | 73 | 112 | 1192 | 128 | 1148 | 370 |
+| Doubtful readings `[?]` | 43 | 18 | 40 | 19 | 65 | 124 | 131 | 125 | 7 | 19 | 174 | 25 | 193 | 55 |
+| 1931 footnotes (`fn`) | 29 | 11 | 19 | 4 | 30 | 22 | 23 | 13 | 0 | 1 | 9 | 0 | 4 | 1 |
 
-Cited works in `data/sources.toml`: 140.
+Cited works in `data/sources.toml`: 142.
 
 Jyeṣṭha notes: the Vaṭa-sāvitrī pūjā (pp.126–128) is a ritual the author copies whole from another manual
 ("अन्यग्रन्थीया"), so its mantras are not tagged as quotations. The Sāvitrī story (pp.128–134) is introduced as
@@ -146,6 +146,16 @@ readings are marked `[?]`. The heading "अथोक्तवत्सरसम�
 OCR's running-head line. Two OCR misreadings of printed numbers (scan 561 "644" for p.544, scan 587 "57" for p.570)
 are fixed by the offset (17), which holds through scan 598 (p.581). New cited work: Śātātapa.
 
+Āśauca notes: from "श्रीकृष्णं दुण्डिराजं च प्रणम्याशौचनिर्णयः" (p.581) to "जीवदेवकृताशौचदीधितिः समाप्ता" (p.596). The opening
+verse and the colophon name Jīvadeva, son of Āpadeva and so Anantadeva's brother, as its author; the colophon still
+counts it part of the Smṛti-kaustubha. It is a terse digest of rules in short sentences: kinds of impurity, birth and
+death impurity by age, varṇa and relation, the food of the impure, dāsas, impurity learnt late, overlapping
+impurities, exceptions, deaths that carry no impurity, the absent and the late saṃskāra, and the new moon within the
+ten days. It is a new dīdhiti (`content/ashauca/`, IDs `sk.a.*`) with one section and seven topics, and is built as its
+own PDF, `sk-ashauca`; the PDF template now takes the dīdhiti's title from its `_index.md`. The OCR of these pages is
+poor (त्र्यह read as यह/व्यह, स्नान as मान, ज्ञेय as शेय throughout); 370 corrections and 55 `[?]`. The OCR reads the
+printed number of p.587 as "5870"; the offset (17) holds through scan 613. New cited works: Aṅgiras, Prajāpati.
+
 Every correction keeps the OCR reading (`{{< corr ocr="…" >}}`) and shows on the web as a highlight with the OCR
 reading on hover. The PDF reading copy prints the corrected text silently and logs every correction in
 `<name>-corrections.tsv`; the draft copy (`--draft`) prints them as apparatus notes "lemma ] OCR reading". Corrections were made from context,
@@ -177,9 +187,9 @@ since no running head names those pages: वैशाखमासकृत्य
 
 ## Still missing before the gate
 
-1. **Page images** at 400 dpi for scan 102–597, then proof-reading pass 1 and pass 2 (different readers) using
+1. **Page images** at 400 dpi for scan 102–613, then proof-reading pass 1 and pass 2 (different readers) using
    `docs/proofreading/caitra-krtyam.md`, `vaisakha-krtyam.md`, `jyestha-krtyam.md`, `ashadha-krtyam.md`,
-   `shravana-krtyam.md`, `bhadrapada-krtyam.md`, `ashvina-krtyam.md`, `kartika-krtyam.md`, `margashirsha-krtyam.md`, `pausha-krtyam.md`, `magha-krtyam.md`, `phalguna-krtyam.md`, `upakramah.md`, `adhimasa.md`, `candrabda.md`, `sankranti.md`, `saurabda.md`, `savanabda.md`, `barhaspatya.md`, `nakshatra.md` and `kali.md`; and a copy of the missing pp.150–151. Status moves `cleaned → proofread-1 → proofread-2`.
+   `shravana-krtyam.md`, `bhadrapada-krtyam.md`, `ashvina-krtyam.md`, `kartika-krtyam.md`, `margashirsha-krtyam.md`, `pausha-krtyam.md`, `magha-krtyam.md`, `phalguna-krtyam.md`, `upakramah.md`, `adhimasa.md`, `candrabda.md`, `sankranti.md`, `saurabda.md`, `savanabda.md`, `barhaspatya.md`, `nakshatra.md`, `kali.md` and `ashauca-nirnayah.md`; and a copy of the missing pp.150–151. Status moves `cleaned → proofread-1 → proofread-2`.
 2. Indices not yet built: subject index and glossary (need `ix` tags and `data/glossary.toml`); the verse-pāda
    index covers set verses only (see the run-in verse question in spec §9).
 3. PDF polish: Tiro Devanagari Sanskrit could not be installed in the build environment, so the PDF falls back
